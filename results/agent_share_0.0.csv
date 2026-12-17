@@ -1,0 +1,5 @@
+rule,agent_share,misreport,capacity_ratio,utilisation,mandate_value,idle_reserved,gini,unmet_high_fit
+fcfs,0.0,0.0,0.8,0.9151,0.7362,0.0849,0.4387,0.2676
+quota,0.0,0.0,0.8,0.8969,0.7140,0.1031,0.2950,0.2714
+price,0.0,0.0,0.8,0.9168,0.7475,0.0832,0.3874,0.2028
+mandate,0.0,0.0,0.8,0.9995,0.9178,0.0000,0.3793,0.0000
